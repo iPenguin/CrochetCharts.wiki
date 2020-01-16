@@ -1,0 +1,19 @@
+## Welcome to the CrochetCharts wiki!
+
+Gathering information here about some of the workings and suggestions for Crochet Charts V1.2
+Hopefully later versions will replace his information.
+
+
+1. [[Best screen setup for optimal use.|Screen Layout]]
+   - Go here to see how to setup Crochet Charts so that you can get useful work done.
+
+2. [[Stitch symbols.|stitch-symbols]]
+   - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.
+
+3. [[Usage guidelines.|usage]]
+   - How to do several kinds of operation in Crochet Charts
+
+4. Original Youtube usage videos:
+   - [2011 original demo](https://www.youtube.com/watch?v=LtfibB7hG8Y)
+   - [2011 stitch library](https://www.youtube.com/watch?v=owl75ns8oBQ)
+

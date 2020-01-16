@@ -9,6 +9,7 @@ Hopefully later versions will replace his information.
 
 2. [[Stitch symbols.|stitch-symbols]]
    - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.
+   - How to use Inkscape to [[author new stitches|authoring-stitches]]
 
 3. [[Usage guidelines.|usage]]
    - How to do several kinds of operation in Crochet Charts

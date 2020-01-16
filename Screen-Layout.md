@@ -4,5 +4,5 @@ The default screen layout for Crochet Charts is useful but with a simple change 
 - Properties is under the 'View' menu dropdown.
 - make it visible then drag the title bar to the right dock area and put it under the color panel
 
-See his video for a users guide:
-- <>
+See this video for a users guide:
+- <https://youtu.be/e6sKrLAqLYE&t=65>

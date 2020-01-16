@@ -17,3 +17,6 @@ Hopefully later versions will replace his information.
    - [2011 original demo](https://www.youtube.com/watch?v=LtfibB7hG8Y)
    - [2011 stitch library](https://www.youtube.com/watch?v=owl75ns8oBQ)
 
+5. User videos:
+   - [Russian usage demo (no sound)](https://www.youtube.com/watch?v=BPdhXTBH-4o)
+   - 

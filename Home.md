@@ -3,6 +3,7 @@
 Gathering information here about some of the workings and suggestions for Crochet Charts V1.2
 Hopefully later versions will replace his information.
 
+Help (in the form of a manual) is available within Crochet Charts by hitting the F1 key or menu 'Help/Crochet Chart Help'
 
 1. [[Best screen setup for optimal use.|Screen Layout]]
    - Go here to see how to setup Crochet Charts so that you can get useful work done.

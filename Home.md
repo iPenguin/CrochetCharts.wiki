@@ -1,7 +1,8 @@
 ## Welcome to the CrochetCharts wiki!
 
 Gathering information here about some of the workings and suggestions for Crochet Charts V1.2
-Hopefully later versions will replace his information.
+Hopefully later versions will replace this information.
+Version 1.2 can be downloaded from here: http://stitchworkssoftware.com/
 
 Help (in the form of a manual) is available within Crochet Charts by hitting the F1 key or menu 'Help/Crochet Chart Help'
 

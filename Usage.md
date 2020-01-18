@@ -17,18 +17,18 @@ E.g. type 'sc' into the filter line. Then you will only see stitches with the le
 Hit the Clear (X) button to clear the filter and see all the stitches again.
 
 ### Grouping some stitches into a group to move together:
-Its useful to group stitches so you can copy/paste (<ctrl-c>/<ctrl-v>) them to save time when working with a repeating pattern or complex stitch made of smaller stitches.
+Its useful to group stitches so you can copy/paste ('ctrl-c'/'ctrl-v') them to save time when working with a repeating pattern or complex stitch made of smaller stitches.
 
-If you select some stitches you can collect them into a group by typing <ctrl-G>. 
+If you select some stitches you can collect them into a group by typing 'ctrl-g'. 
 When you select anywhere in the group a box will be drawn around the outside and you can move/scale/etc as a group.
-Once selected you can ungroup them by typing <ctrl-shift-g>.
+Once selected you can ungroup them by typing 'ctrl-shift-g'.
 
 ### Selecting on the canvas:
 Selecting is by drawing while holding the left mouse button down on the canvas.
-There are three selecting modes - choose one frm eth top menu bar - rectangle, lasso, or line.
-Lasso is a good one to stat with.
+There are three selecting modes - choose one from the top menu bar - rectangle, lasso, or line.
+Lasso is a good one to start with.
 When drawing, if your shape crosses a stitch then it will be added to the current selection.
-Holding down <ctrl-shift> when drawing will add to an existing selection. So you can collect a group of stitches together in several actions.
+Holding down 'ctrl-shift' when drawing will add to an existing selection. So you can collect a group of stitches together in several actions.
 
 ### Moving, rotating, scaling, coloring Stitches
 There are 4 tools on the toolbar. Each tool defines what happens when you click on a stitch.
@@ -41,5 +41,5 @@ Learning the keyboard shortcuts will save you an amazing amount of time and ther
    - keyboard shortcut is 'c'
 - Rotate is used to rotate a stitch or group.
    - keyboard shortcut is 'r'
-- Scale is used to make e stitch or group larger or maller
+- Scale is used to make the stitch, or group, larger or smaller
    - keyboard shortcut is 's'

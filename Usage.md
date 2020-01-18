@@ -1,5 +1,5 @@
 The basic process is:
-(assuming you have set up as described in 'setting up'
+(assuming you have set up as described in 'setting up'):
 
 1. Create a canvas to work on by clicking OK when the program opens.
 2. Select a stitch from the Stitches pane.

@@ -9,22 +9,24 @@ Help (in the form of a manual) is available within Crochet Charts by hitting the
    - Go here to see how to setup Crochet Charts so that you can get useful work done.
       - Add properties window to UI
 
-2. [[Usage guidelines.|usage]]
+2. [[Usage guidelines.|Usage]]
    - How to do several kinds of operation in Crochet Charts
+
+3. [[Known problems and workarounds|Problems]]
    - How to avoid certain usability problems.
 
-3. Original Youtube usage videos:
+4. Original Youtube usage videos:
    - [2011 original demo](https://www.youtube.com/watch?v=LtfibB7hG8Y)
    - [2011 stitch library](https://www.youtube.com/watch?v=owl75ns8oBQ)
 
-4. Forum:
+5. Forum:
    - A dedicated forum exists on Ravelry here:
        - https://www.ravelry.com/groups/stitch-works-software
 
-5. User videos:
+6. User videos:
    - [Russian usage demo (no sound)](https://www.youtube.com/watch?v=BPdhXTBH-4o)
    - 
 
-6. [[Stitch symbols.|stitch-symbols]]
+7. [[Stitch symbols.|stitch-symbols]]
    - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.
    - How to use Inkscape to [[author new stitches|authoring-stitches]]

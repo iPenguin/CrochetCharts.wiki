@@ -3,11 +3,11 @@ The basic process is:
 
 1. Create a canvas to work on by clicking OK when the program opens.
 2. Select a stitch from the Stitches pane.
-3. Clicking on the canvas places the stitch.
+3. Clicking on the canvas places the stitch. You can reposition/rotate/scale and recolor them.
 4. Add more stitches until you have a diagram.
-5. Add indicators and labels as required
-6. Save as a .pattern file
-7. Export as an svg file for further editing in Inkscape or vector drawing program of your choice to add any more elemsnt you need.
+5. Add indicators and labels as required.
+6. Save as a .pattern file.
+7. Export as an svg file for further editing in Inkscape or vector drawing program of your choice to add any more elements you need.
 
 ## Details:
 ### Selecting stitches from Stitches pane:

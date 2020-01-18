@@ -8,13 +8,13 @@ Hopefully later versions will replace his information.
    - Go here to see how to setup Crochet Charts so that you can get useful work done.
       - Add properties window to UI
 
-2. [[Stitch symbols.|stitch-symbols]]
-   - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.
-   - How to use Inkscape to [[author new stitches|authoring-stitches]]
-
-3. [[Usage guidelines.|usage]]
+2. [[Usage guidelines.|usage]]
    - How to do several kinds of operation in Crochet Charts
    - How to avoid certain usability problems.
+
+3. [[Stitch symbols.|stitch-symbols]]
+   - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.
+   - How to use Inkscape to [[author new stitches|authoring-stitches]]
 
 4. Original Youtube usage videos:
    - [2011 original demo](https://www.youtube.com/watch?v=LtfibB7hG8Y)

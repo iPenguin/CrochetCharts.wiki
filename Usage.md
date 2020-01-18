@@ -10,7 +10,7 @@ The basic process is:
 7. Export as an svg file for further editing in Inkscape or vector drawing program of your choice to add any more elements you need.
 
 ## Details:
-### Selecting stitches from Stitches pane:
+### Selecting a stitch from Stitches pane:
 There are many stitches in the system to choose from.
 To make it easier to find any given stitch use the Filter line to limit your visible choices.
 E.g. type 'sc' into the filter line. Then you will only see stitches with the letters 'sc' in them somewhere.
@@ -27,8 +27,9 @@ Once selected you can ungroup them by typing 'ctrl-shift-g'.
 Selecting is by drawing while holding the left mouse button down on the canvas.
 There are three selecting modes - choose one from the top menu bar - rectangle, lasso, or line.
 Lasso is a good one to start with.
+
 When drawing, if your shape crosses a stitch then it will be added to the current selection.
-Holding down 'ctrl-shift' when drawing will add to an existing selection. So you can collect a group of stitches together in several actions.
+Holding down 'ctrl-shift' when drawing will add to an existing selection. So you can collect a group of stitches together in several actions. You could then group them together perhaps to use as a repeating pattern.
 
 ### Moving, rotating, scaling, coloring Stitches
 There are 4 tools on the toolbar. Each tool defines what happens when you click on a stitch.

@@ -4,11 +4,11 @@ Gathering information here about some of the workings and suggestions for Croche
 Hopefully later versions will replace this information.
 Version 1.2 can be downloaded from here: http://stitchworkssoftware.com/
 
-Help (in the form of a manual) is available within Crochet Charts by hitting the F1 key or menu 'Help/Crochet Chart Help'
+Help (in the form of a manual) is available within Crochet Charts by hitting the F1 key or menu Help/'Crochet Chart Help'
 
 1. [[Best screen setup for optimal use.|Screen Layout]]
    - Go here to see how to setup Crochet Charts so that you can get useful work done.
-      - Add properties window to UI
+      - I.e. Add properties window to UI
 
 2. [[Usage guidelines.|Usage]]
    - How to do several kinds of operation in Crochet Charts
@@ -16,7 +16,7 @@ Help (in the form of a manual) is available within Crochet Charts by hitting the
 3. [[Known problems and workarounds|Problems]]
    - How to avoid certain usability problems.
 
-4. Original Youtube usage videos:
+4. Original Youtube usage videos (how to use):
    - [2011 original demo](https://www.youtube.com/watch?v=LtfibB7hG8Y)
    - [2011 stitch library](https://www.youtube.com/watch?v=owl75ns8oBQ)
 

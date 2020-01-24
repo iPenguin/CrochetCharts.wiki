@@ -26,7 +26,8 @@ Help (in the form of a manual) is available within Crochet Charts by hitting the
 
 6. User videos:
    - [Russian usage demo (no sound)](https://www.youtube.com/watch?v=BPdhXTBH-4o)
-   - 
+   - [Difference between US and UK naming - Why](https://www.youtube.com/watch?v=tF2EsztgoNo)
+   - [Reading a chart (30min)](https://www.youtube.com/watch?v=6bo7IOCysNc)
 
 7. [[Stitch symbols.|stitch-symbols]]
    - How to add new stitch symbols and replacing existing ones. Also links to sets of user symbols for sharing.

@@ -8,18 +8,7 @@ The new sets:
 
 The original authors of Crochet Charts put in an undocumented feature which allows us to load in a lot of symbols using simple xml files. We are grateful for this.
 
-### Finding your configuration directory
-
-### Updating Tunisian Symbols
-
-### Adding replacement Symbols
-
-### Adding new symbols
-
-### How to add sets
-We are not using sets to do the above work for several reasons (mainly ease of use). However sets are a useful way for users to share new sets of stitches. E.g. a cluster and variants in they style of your choice.
+Currently this information is all here:
+- https://github.com/Neon22/Crochet-Charts-Stitch-Sets/tree/master/Updating%20Crochet%20Charts%20v1.2
 
 
-
-## Internal details for authors and developers.
-[[In-depth internals of Stitch library files and processes|library-internals]]

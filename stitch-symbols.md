@@ -9,6 +9,6 @@ The new sets:
 The original authors of Crochet Charts put in an undocumented feature which allows us to load in a lot of symbols using simple xml files. We are grateful for this.
 
 Currently this information is all here:
-- https://github.com/Neon22/Crochet-Charts-Stitch-Sets/tree/master/Updating%20Crochet%20Charts%20v1.2
+- [Replacement Stitch Symbols](https://github.com/Neon22/Crochet-Charts-replacement-stitches)
 
 

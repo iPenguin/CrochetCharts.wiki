@@ -11,4 +11,4 @@ The original authors of Crochet Charts put in an undocumented feature which allo
 Currently this information is all here:
 - [Replacement Stitch Symbols](https://github.com/Neon22/Crochet-Charts-replacement-stitches)
 
-
+It is now recommended to use a grid size of 30 x 30 when using a row based grid.
